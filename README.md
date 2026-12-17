@@ -1,6 +1,6 @@
 # K9Company
 
-Interactive, single-page setup guide for Stanley Krawec's Virginia LLC (working K9 services) and Florida operations, prepared by Accel Analysis.
+Interactive, single-page onboarding guide for any working K9 services client forming a Virginia LLC and operating in Florida, prepared by Accel Analysis. An optional Client name field in the header personalizes the header, questions, and meeting notes; it defaults to "K9 Startup Client".
 
 - App: `site/` (static HTML, CSS, JS; no build step). Open `site/index.html` locally or serve the folder.
 - Deploy: `.github/workflows/pages.yml` publishes `site/` to GitHub Pages on every push to `main`.

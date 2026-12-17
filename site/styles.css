@@ -81,3 +81,34 @@ textarea{min-height:96px;resize:vertical}
 @media (max-width:860px){.layout{grid-template-columns:1fr;padding:12px}.stepnav{position:static}.stepnav ol{display:flex;overflow-x:auto;gap:4px}.stepnav li{flex:none}.stepnav button{width:auto}.stlabel{display:none}.facts dl{grid-template-columns:1fr}.topbar{padding:10px 12px}.topbar .btn{padding:8px 12px;font-size:14px}.brand-name{font-size:16px}.card{padding:18px}.brand-sub{display:none}h1{font-size:24px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.topbar,.stepnav,.navrow,.skip-link,#toast,.noprint{display:none!important}.layout{display:block;padding:0}body{background:#fff}.card{border:0;padding:0 0 12px}}
+
+/* Client name field */
+.clienthdr{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:14px;color:var(--gray);font-weight:600;white-space:nowrap}
+.clienthdr input{font:inherit;font-size:16px;color:var(--ink);font-weight:400;padding:8px 12px;min-height:44px;width:220px;border:1.5px solid #8C9AB5;border-radius:10px;background:#fff}
+.brand{margin-right:8px}
+
+/* Desktop / widescreen: use the full screen */
+@media (min-width:1024px){
+  .layout{max-width:none;grid-template-columns:300px minmax(0,1fr);gap:28px;padding:28px 40px}
+  .topbar{padding:12px 40px}
+  .foot{max-width:none;padding:8px 40px 32px}
+  .stepnav{padding:14px}
+  .stepnav button{font-size:16px}
+  #view{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(360px,.88fr);gap:24px;align-items:start}
+  #view>.card{margin-bottom:0}
+  .facts{position:sticky;top:92px;max-height:calc(100vh - 116px);overflow:auto}
+  .card{padding:28px 32px}
+  h1{font-size:30px}
+  .question{font-size:22px}
+  .facts dl{grid-template-columns:minmax(120px,170px) 1fr}
+  #view:has(>section:nth-child(3)){grid-template-columns:minmax(0,1.6fr) minmax(340px,.8fr)}
+  #view:has(>section:nth-child(3))>section:first-child{grid-column:1 / -1}
+  .sumgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1600px){
+  .layout{padding:32px 56px}
+  .topbar{padding:14px 56px}
+  body{font-size:18px}
+  h1{font-size:32px}
+}
+@media (max-width:860px){.clienthdr{margin-left:auto}.clienthdr span{position:absolute;left:-9999px}.clienthdr input{width:120px;font-size:15px}}

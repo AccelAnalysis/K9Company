@@ -1,0 +1,38 @@
+/* Virginia localities: official business license / Commissioner of the Revenue pages.
+   URLs gathered Dec 17, 2026 from each locality's official domain. */
+window.VA_LOCALITIES = [
+  { name: "Isle of Wight County", aliases: ["isle of wight","iow","smithfield","windsor","carrollton"], office: "Commissioner of the Revenue · Business Licensing", url: "https://www.isleofwight.gov/government/commissioner_of_the_revenue/business_licensing/index.php", note: "License and tax due before the first day of business; zoning check through Central Permitting first. A license may not be required below $25,000 in gross receipts." },
+  { name: "Southampton County", aliases: ["southampton","courtland"], office: "Commissioner of the Revenue · Business License", url: "https://www.southamptoncounty.org/government/commissioner_of_the_revenue/business_licence.php" },
+  { name: "City of Suffolk", aliases: ["suffolk"], office: "Commissioner of the Revenue · Business Tax & License", url: "https://www.suffolkva.us/183/Business-Tax-License", note: "Written zoning clearance from Planning & Community Development first; license before operations begin." },
+  { name: "City of Chesapeake", aliases: ["chesapeake"], office: "Commissioner of the Revenue · New Business License Procedures", url: "https://www.cityofchesapeake.net/3508/New-Business-License-Procedures" },
+  { name: "City of Virginia Beach", aliases: ["virginia beach","va beach","vb"], office: "Commissioner of the Revenue · Business Taxpayers", url: "https://cor.virginiabeach.gov/businesses/business-taxpayers" },
+  { name: "City of Norfolk", aliases: ["norfolk"], office: "Commissioner of the Revenue · New Business License Application", url: "https://norfolk.gov/FormCenter/Commissioner-of-the-Revenue-13/Business-License-Application-57" },
+  { name: "City of Portsmouth", aliases: ["portsmouth"], office: "Commissioner of the Revenue · Business License Application", url: "https://www.portsmouthva.gov/business-license-application" },
+  { name: "City of Newport News", aliases: ["newport news","nn"], office: "Commissioner of the Revenue · Business License Tax", url: "https://www.nnva.gov/579/Business-License-Tax" },
+  { name: "City of Hampton", aliases: ["hampton"], office: "Commissioner of the Revenue · Business Licenses", url: "https://www.hampton.gov/563/Business-Licenses" },
+  { name: "York County", aliases: ["york","yorktown"], office: "Commissioner of the Revenue · Business Taxes", url: "https://www.yorkcounty.gov/485/Business-Taxes" },
+  { name: "James City County", aliases: ["james city","jcc","toano"], office: "Commissioner of the Revenue · Business Licenses (New)", url: "https://www.jamescitycountyva.gov/439/Business-Licenses-New" },
+  { name: "City of Williamsburg", aliases: ["williamsburg"], office: "Commissioner of the Revenue · Business Licenses & Taxes", url: "https://williamsburgva.gov/238/Business-Licenses-Taxes" },
+  { name: "City of Poquoson", aliases: ["poquoson"], office: "City of Poquoson · Commissioner of the Revenue", url: "https://www.poquoson-va.gov/" },
+  { name: "City of Franklin", aliases: ["franklin"], office: "Commissioner of the Revenue", url: "https://www.franklinva.gov/210/Commissioner-of-the-Revenue" },
+  { name: "Surry County", aliases: ["surry"], office: "Commissioner of the Revenue · Business Licenses", url: "https://www.surrycountyva.gov/185/Business-Licenses" },
+  { name: "Sussex County", aliases: ["sussex","waverly"], office: "Commissioner of the Revenue · Business License Application", url: "https://sussexcountyva.gov/department/commissioner-of-the-revenue/business-license-application/" },
+  { name: "Chesterfield County", aliases: ["chesterfield","midlothian","chester"], office: "Commissioner of the Revenue · Business License", url: "https://www.chesterfield.gov/businesslicense" },
+  { name: "Henrico County", aliases: ["henrico","glen allen"], office: "Business License", url: "https://henrico.gov/services/business-license/" },
+  { name: "City of Richmond", aliases: ["richmond","rva"], office: "Finance · BPOL Tax", url: "https://www.rva.gov/finance/bpol-tax" },
+  { name: "Hanover County", aliases: ["hanover","ashland","mechanicsville"], office: "Commissioner of the Revenue · Business Licenses", url: "https://www.hanovercounty.gov/384/Business-Licenses" },
+  { name: "Fairfax County", aliases: ["fairfax"], office: "Starting a Business · License & Taxes", url: "https://www.fairfaxcounty.gov/topics/starting-business-step-3-license-taxes" },
+  { name: "Loudoun County", aliases: ["loudoun","leesburg","ashburn"], office: "Commissioner of the Revenue · Business License Tax", url: "https://www.loudoun.gov/1552/Business-License-Tax" },
+  { name: "Prince William County", aliases: ["prince william","pwc","woodbridge","manassas"], office: "Tax Administration · Business License", url: "https://www.pwcva.gov/department/tax-administration/business-license/" },
+  { name: "Arlington County", aliases: ["arlington"], office: "Business License and Taxes", url: "https://www.arlingtonva.us/Government/Programs/Taxes/Business-License-and-Taxes" },
+  { name: "City of Alexandria", aliases: ["alexandria"], office: "Finance · Business License Tax", url: "https://www.alexandriava.gov/taxes/business-license-tax" },
+  { name: "Stafford County", aliases: ["stafford"], office: "Commissioner of the Revenue · New Business", url: "https://staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/business_taxes/new_business.php" },
+  { name: "Spotsylvania County", aliases: ["spotsylvania","spotsy"], office: "Commissioner of the Revenue · Business License", url: "https://www.spotsylvania.va.us/528/Business-License" },
+  { name: "Albemarle County", aliases: ["albemarle"], office: "Finance · Business License Taxes", url: "https://www.albemarle.org/government/finance/business-license-taxes" },
+  { name: "City of Charlottesville", aliases: ["charlottesville","cville"], office: "Commissioner of the Revenue · Business License Tax", url: "https://www.charlottesville.gov/186/Business-License-Tax" },
+  { name: "City of Roanoke", aliases: ["roanoke city","roanoke"], office: "Commissioner of the Revenue · Business License", url: "https://www.roanokeva.gov/633/Business-License" },
+  { name: "Roanoke County", aliases: ["roanoke county","salem"], office: "Commissioner of the Revenue · Business Licenses", url: "https://www.roanokecountyva.gov/449/Business-Licenses" },
+  { name: "Montgomery County", aliases: ["montgomery","blacksburg","christiansburg"], office: "Commissioner of the Revenue", url: "https://montva.com/1/departments-services/commissioner-of-revenue", note: "If the business is inside a town (Blacksburg or Christiansburg), check that town's business license office too." },
+  { name: "Frederick County", aliases: ["frederick","winchester"], office: "Commissioner of the Revenue · New Business License Steps", url: "https://www.fcva.us/departments/commissioner-of-the-revenue/business-division/business-license-information/obtain-a-new-business-license-step-by-step-instructions" }
+];
+window.VA_LOCALITY_FALLBACK = { name: "Other Virginia locality", office: "Virginia.gov · Local government directory", url: "https://www.virginia.gov/local-government/", note: "Find the county or city, then its Commissioner of the Revenue (business license / BPOL) page." };

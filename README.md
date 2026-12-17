@@ -1,4 +1,4 @@
-# K9_StartUp
+# K9Company
 
 Interactive, single-page setup guide for Stanley Krawec's Virginia LLC (working K9 services) and Florida operations, prepared by Accel Analysis.
 
